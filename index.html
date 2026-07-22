@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!--
+  NOTA INTERNA (non visibile all'ospite): demo generata da dati pubblici
+  (Booking.com, TripAdvisor, PagineGialle, Facebook, bed-and-breakfast.it).
+  Foto reali della struttura da sostituire alle illustrazioni prima della pubblicazione.
+-->
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B&amp;B Le Rose — Pistoia</title>
+<meta name="description" content="B&B Le Rose a Pistoia: camere accoglienti, colazione fatta in casa, ospitalità di Cristina. Zona tranquilla vicino al centro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --botanic:#2f3d2a;
+    --botanic-2:#3d4f36;
+    --rose:#c1707a;
+    --rose-dim:#a35862;
+    --sand:#f1e7d8;
+    --sand-2:#e6d8c2;
+    --gold:#b98b4e;
+    --ink:#2a2620;
+    --muted:#6b6357;
+    --radius:3px;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; font-family:'Nunito Sans', sans-serif; background:var(--sand); color:var(--ink); -webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Cormorant', serif; font-weight:600;}
+  a{color:inherit;}
+  .mono{font-family:'Space Mono', monospace;}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important;} }
+
+  nav{position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:18px 6vw; background:rgba(241,231,216,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--sand-2);}
+  .logo{font-family:'Cormorant', serif; font-weight:600; font-size:1.5rem; color:var(--botanic); display:flex; align-items:center; gap:10px;}
+  .nav-links{display:flex; gap:26px; list-style:none; margin:0; padding:0; font-size:0.92rem;}
+  .nav-links a{text-decoration:none; color:var(--muted); transition:color .2s;}
+  .nav-links a:hover{color:var(--rose-dim);}
+  .nav-cta{background:var(--rose); color:#fff; padding:10px 20px; border-radius:var(--radius); text-decoration:none; font-weight:600; font-size:0.88rem; white-space:nowrap;}
+  .nav-cta:hover{background:var(--rose-dim);}
+  @media (max-width:820px){ .nav-links{display:none;} }
+
+  .hero{position:relative; min-height:90vh; display:flex; align-items:center; background:linear-gradient(170deg, var(--botanic) 0%, var(--botanic-2) 100%); color:var(--sand); padding:0 6vw; overflow:hidden;}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:60px; align-items:center; width:100%; position:relative; z-index:2;}
+  .rose-line{position:absolute; opacity:0.12; z-index:1;}
+  .eyebrow{font-family:'Space Mono',monospace; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:18px;}
+  .hero h1{font-size:clamp(2.6rem,5.2vw,4rem); line-height:1.08; margin:0 0 22px; font-style:italic;}
+  .hero p{font-size:1.1rem; line-height:1.65; color:#dfe3d9; max-width:440px; margin:0 0 32px;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-primary{background:var(--rose); color:#fff; padding:15px 28px; border-radius:var(--radius); text-decoration:none; font-weight:700; display:inline-flex; align-items:center; gap:10px; transition:background .2s, transform .2s;}
+  .btn-primary:hover{background:var(--rose-dim); transform:translateY(-2px);}
+  .btn-secondary{border:1px solid rgba(241,231,216,0.35); color:var(--sand); padding:14px 26px; border-radius:var(--radius); text-decoration:none; font-weight:600;}
+  .btn-secondary:hover{border-color:var(--sand); background:rgba(241,231,216,0.06);}
+  .hero-visual{position:relative;}
+  .rating-float{position:absolute; bottom:-18px; left:-18px; background:#fff; color:var(--ink); padding:16px 20px; border-radius:var(--radius); box-shadow:0 20px 40px -18px rgba(0,0,0,0.4); display:flex; gap:14px; align-items:center;}
+  .rating-float b{font-family:'Cormorant',serif; font-size:1.6rem; color:var(--rose-dim);}
+  .rating-float span{font-size:0.75rem; color:var(--muted); display:block;}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr;} .hero-visual{order:-1; margin-bottom:20px;} }
+
+  section{padding:88px 6vw;}
+  .section-head{max-width:600px; margin:0 auto 48px; text-align:center;}
+  .section-head .eyebrow-2{font-family:'Space Mono',monospace; font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--rose-dim); display:block; margin-bottom:12px;}
+  .section-head h2{font-size:clamp(2rem,3.6vw,2.8rem); margin:0 0 14px; font-style:italic;}
+  .section-head p{color:var(--muted); font-size:1.02rem; line-height:1.6;}
+
+  .chi-siamo{background:#fff;}
+  .chi-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; max-width:1100px; margin:0 auto;}
+  .chi-text p{font-size:1.05rem; line-height:1.75; color:#3a352c; margin:0 0 16px;}
+  .chi-text strong{color:var(--rose-dim);}
+  .quote-block{border-left:3px solid var(--rose); padding-left:18px; font-style:italic; color:var(--muted); margin-top:22px;}
+  .chi-visual{background:var(--sand-2); aspect-ratio:1/1; border-radius:var(--radius); display:flex; align-items:center; justify-content:center;}
+  @media (max-width:900px){ .chi-grid{grid-template-columns:1fr;} }
+
+  .camere{background:var(--sand);}
+  .camere-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; max-width:1200px; margin:0 auto;}
+  .camera-card{background:#fff; border-radius:var(--radius); overflow:hidden; box-shadow:0 10px 30px -18px rgba(0,0,0,0.2);}
+  .camera-visual{aspect-ratio:4/3; background:linear-gradient(135deg, var(--sand-2), #d9c9ab);}
+  .camera-body{padding:22px;}
+  .camera-body h3{font-size:1.3rem; margin:0 0 8px;}
+  .camera-body p{font-size:0.92rem; color:var(--muted); line-height:1.55; margin:0;}
+  @media (max-width:900px){ .camere-grid{grid-template-columns:1fr;} }
+
+  .colazione{background:var(--rose); color:#fff; text-align:center;}
+  .colazione .section-head p{color:rgba(255,255,255,0.9);}
+  .colazione-items{display:flex; flex-wrap:wrap; justify-content:center; gap:14px; max-width:700px; margin:0 auto;}
+  .colazione-chip{border:1px solid rgba(255,255,255,0.4); padding:9px 18px; border-radius:20px; font-size:0.9rem;}
+
+  .recensioni{background:#fff;}
+  .rev-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px; max-width:1000px; margin:0 auto;}
+  .rev-card{background:var(--sand); padding:28px; border-radius:var(--radius);}
+  .rev-card p{font-style:italic; color:#3a352c; line-height:1.6; margin:0 0 14px;}
+  .rev-card .who{font-family:'Space Mono',monospace; font-size:0.78rem; color:var(--rose-dim);}
+  @media (max-width:820px){ .rev-grid{grid-template-columns:1fr;} }
+
+  .contatti{background:var(--botanic); color:var(--sand);}
+  .contatti-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px; max-width:1100px; margin:0 auto;}
+  .contatto-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:20px;}
+  .contatto-list li{display:flex; gap:16px; align-items:flex-start; font-size:1.02rem;}
+  .contatto-list .ic{font-family:'Space Mono',monospace; color:var(--gold); font-weight:700; text-transform:uppercase; font-size:0.8rem; min-width:60px;}
+  .map-frame{border-radius:var(--radius); overflow:hidden; min-height:280px;}
+  .map-frame iframe{width:100%; height:100%; min-height:280px; border:0;}
+  @media (max-width:820px){ .contatti-grid{grid-template-columns:1fr;} }
+
+  footer{background:#26301f; color:#c7cdbe; padding:40px 6vw 26px; font-size:0.85rem;}
+  .footer-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:20px; padding-bottom:22px; border-bottom:1px solid rgba(199,205,190,0.15);}
+  .footer-brand{font-family:'Cormorant', serif; font-size:1.3rem; color:var(--sand); font-style:italic;}
+  .footer-bottom{padding-top:18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.78rem;}
+  :focus-visible{outline:2px solid var(--rose); outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🌹 Le Rose</div>
+  <ul class="nav-links">
+    <li><a href="#chi-siamo">Cristina</a></li>
+    <li><a href="#camere">Camere</a></li>
+    <li><a href="#recensioni">Recensioni</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/393288935090" target="_blank" rel="noopener">Richiedi disponibilità</a>
+</nav>
+
+<header class="hero">
+  <svg class="rose-line" width="500" height="500" style="top:-100px; right:-100px;" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="none" stroke="#f1e7d8" stroke-width="1"/><circle cx="100" cy="100" r="60" fill="none" stroke="#f1e7d8" stroke-width="1"/></svg>
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Bed &amp; Breakfast · Pistoia</span>
+      <h1>Un soggiorno che sa di casa, a due passi da Pistoia.</h1>
+      <p>Cristina vi accoglie nel suo B&B immerso nel verde di Masiano: camere curate, colazione fatta con le proprie mani e la tranquillità che in centro non si trova.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="https://wa.me/393288935090" target="_blank" rel="noopener">Scrivi su WhatsApp →</a>
+        <a class="btn-secondary" href="#camere">Guarda le camere</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="chi-visual" style="aspect-ratio:4/3; background:linear-gradient(135deg, #47593d, #2f3d2a);">
+        <svg width="45%" viewBox="0 0 100 100"><circle cx="50" cy="55" r="18" fill="#c1707a" opacity="0.85"/><circle cx="35" cy="45" r="14" fill="#c1707a" opacity="0.6"/><circle cx="65" cy="45" r="14" fill="#c1707a" opacity="0.6"/><rect x="47" y="70" width="6" height="22" fill="#3d4f36"/></svg>
+      </div>
+      <div class="rating-float"><b>9,1</b><span>Booking.com — coppie</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="chi-siamo" id="chi-siamo">
+  <div class="section-head">
+    <span class="eyebrow-2">Chi vi accoglie</span>
+    <h2>Cristina</h2>
+  </div>
+  <div class="chi-grid">
+    <div class="chi-text">
+      <p>Da qualche anno <strong>Cristina Gori</strong> ha intrapreso l'avventura del B&B Le Rose, in zona Case Nuove di Masiano, a pochi minuti dal centro di Pistoia e dall'uscita dell'autostrada A11.</p>
+      <p>Persona disponibile e solare, tiene molto alla pulizia degli ambienti e si impegna perché ogni ospite trovi un soggiorno curato nei dettagli — dalla colazione preparata in casa all'accoglienza personale.</p>
+      <div class="quote-block">"Cristina è davvero una persona che ti mette a tuo agio con la propria ospitalità e generosità, ti fa sentire come se fossi a casa tua."</div>
+    </div>
+    <div class="chi-visual"></div>
+  </div>
+</section>
+
+<section class="camere" id="camere">
+  <div class="section-head">
+    <span class="eyebrow-2">Dove dormirete</span>
+    <h2>Le camere</h2>
+    <p>Accoglienti ed eleganti, con bagno privato, aria condizionata e Wi-Fi gratuito.</p>
+  </div>
+  <div class="camere-grid">
+    <div class="camera-card">
+      <div class="camera-visual"></div>
+      <div class="camera-body"><h3>Camera Doppia</h3><p>Bagno privato, set di accoglienza, TV a schermo piatto.</p></div>
+    </div>
+    <div class="camera-card">
+      <div class="camera-visual"></div>
+      <div class="camera-body"><h3>Camera con Vista Giardino</h3><p>Silenziosa e luminosa, con angolo relax.</p></div>
+    </div>
+    <div class="camera-card">
+      <div class="camera-visual"></div>
+      <div class="camera-body"><h3>Cucina in Comune</h3><p>Frigo, macchina da caffè e fornelli a disposizione degli ospiti.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="colazione">
+  <div class="section-head">
+    <span class="eyebrow-2" style="color:#fff;">Al mattino</span>
+    <h2 style="color:#fff;">Colazione fatta in casa</h2>
+    <p>Un buffet ricco, con qualcosa di fatto da Cristina quasi ogni giorno.</p>
+  </div>
+  <div class="colazione-items">
+    <span class="colazione-chip">Fette biscottate e marmellate</span>
+    <span class="colazione-chip">Torte e biscotti fatti in casa</span>
+    <span class="colazione-chip">Yogurt e cereali</span>
+    <span class="colazione-chip">Caffè, cappuccino, succhi</span>
+  </div>
+</section>
+
+<section class="recensioni" id="recensioni">
+  <div class="section-head">
+    <span class="eyebrow-2">Cosa dicono gli ospiti</span>
+    <h2>Recensioni</h2>
+  </div>
+  <div class="rev-grid">
+    <div class="rev-card">
+      <p>Posizione un po' fuori dal centro ma proprio per questo tranquilla: sonno perfetto, camere curate con gusto, tante piccole attenzioni per l'ospite.</p>
+      <div class="who">— Ospite, TripAdvisor</div>
+    </div>
+    <div class="rev-card">
+      <p>Pulizia impeccabile e colazione abbondante; la titolare segue personalmente ogni cliente con grande cordialità.</p>
+      <div class="who">— Ospite, Booking.com</div>
+    </div>
+  </div>
+</section>
+
+<section class="contatti" id="contatti">
+  <div class="contatti-grid">
+    <div>
+      <span class="section-head eyebrow-2" style="text-align:left; margin-bottom:12px; display:block;">Contatti</span>
+      <h2 style="margin:0 0 24px;">Prenota il tuo soggiorno</h2>
+      <ul class="contatto-list">
+        <li><span class="ic">Tel</span> <a href="tel:+393288935090">328 893 5090</a> (anche WhatsApp)</li>
+        <li><span class="ic">Dove</span> Via Vergine dei Mei 5, 51100 Pistoia (PT) — zona Masiano</li>
+        <li><span class="ic">Note</span> Animali di piccola/media taglia ammessi su richiesta</li>
+      </ul>
+    </div>
+    <div class="map-frame">
+      <iframe loading="lazy" title="Mappa B&amp;B Le Rose" src="https://maps.google.com/maps?q=Via%20Vergine%20dei%20Mei%205%2C%20Pistoia&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-row">
+    <div class="footer-brand">Le Rose</div>
+    <div class="mono" style="font-size:0.8rem;">328 893 5090</div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 B&B Le Rose di Gori Cristina — Pistoia</span>
+    <span>Via Vergine dei Mei 5, Masiano</span>
+  </div>
+</footer>
+
+</body>
+</html>
